@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+*.pyc
+.venv/
+venv/
+
+# Sub-repos independentes
+2026-2-unievangelica-payments/
+2026-2-unievangelica-payments-7oA/
+2026-2-unievangelica-payments-7ob/
+
+# AI tooling
+.claude/
+
+# OS
+.DS_Store

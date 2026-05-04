@@ -1,0 +1,34 @@
+=================================================================
+  NOTA FINAL -- Matheus Sabino Ribeiro
+  Matricula : 2313148
+  GitHub    : Madara062
+  Avaliado  : 2026-05-04 11:55
+=================================================================
+
+  PRATICA 11 -- Testes Unitarios (test_pagamentos.py)
+  PR: #23
+  C1  Bug juros (assert == 105.0)    : 0.25 / 0.25
+  C2  Estrutura AAA                  : 0.25 / 0.25
+  C3  BVA test_processar_reembolso   : 0.25 / 0.25
+  C4  CI verde (todos os testes)      : 0.25 / 0.25
+  SUBTOTAL Pratica11                 : 1.00 / 1.00
+
+  LAB AVANCADO -- Integracao SQLite (app/carrinho_db.py)
+  PR: Nao submetido
+  Gabarito  : 0 / 16 testes passaram
+  SUBTOTAL Lab Avancado              : 0.00 / 1.00
+
+  Observacoes Lab Avancado:
+    * PR de Lab Avancado nao submetido
+
+-----------------------------------------------------------------
+  NOTA FINAL (Pratica11 + Lab)       : 1.00 / 2.00
+=================================================================
+
+  TEXTO PARA NOTIFICACAO DO ALUNO
+-----------------------------------------------------------------
+
+  [Lab Avancado] PR nao encontrado.
+  -> Submeta um PR na branch lab11-extra/NomeSobrenome-Matricula
+     com app/carrinho_db.py e tests/test_carrinho_integracao.py.
+-----------------------------------------------------------------

@@ -1,0 +1,34 @@
+=================================================================
+  NOTA FINAL -- Arthur Caixeta de Souza
+  Matricula : 2310864
+  GitHub    : ArthurCaixet0
+  Avaliado  : 2026-05-04 11:54
+=================================================================
+
+  PRATICA 11 -- Testes Unitarios (test_pagamentos.py)
+  PR: #27
+  C1  Bug juros (assert == 105.0)    : 0.25 / 0.25
+  C2  Estrutura AAA                  : 0.00 / 0.25
+  C3  BVA test_processar_reembolso   : 0.25 / 0.25
+  C4  CI verde (todos os testes)      : 0.25 / 0.25
+  SUBTOTAL Pratica11                 : 0.75 / 1.00
+
+  Observacoes Pratica11:
+    * C2 (0.00): estrutura AAA ausente em 4/4 funcoes. Cada test_* deve conter # Arrange, # Act e # Assert separando as secoes.
+
+  LAB AVANCADO -- Integracao SQLite (app/carrinho_db.py)
+  PR: #67
+  Gabarito  : 16 / 16 testes passaram
+  SUBTOTAL Lab Avancado              : 1.00 / 1.00
+
+  Obs geral: pratica11 PR#27; lab11 branch=pratica12
+
+-----------------------------------------------------------------
+  NOTA FINAL (Pratica11 + Lab)       : 1.75 / 2.00
+=================================================================
+
+  TEXTO PARA NOTIFICACAO DO ALUNO
+-----------------------------------------------------------------
+  [Pratica11 -- PR #27]
+    - C2 (0.00): estrutura AAA ausente em 4/4 funcoes. Cada test_* deve conter # Arrange, # Act e # Assert separando as secoes.
+-----------------------------------------------------------------
