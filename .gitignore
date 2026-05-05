@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # macOS
 .DS_Store
 **/.DS_Store
@@ -21,3 +22,22 @@ venv/
 
 # OS
 .DS_Store
+=======
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.env
+.venv
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+>>>>>>> 5318e71d0d797bb4eda42676bb217f678410b6f9
