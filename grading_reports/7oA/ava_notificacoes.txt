@@ -1,9 +1,8 @@
 # Notificações AVA — Turma 7oA — Aula 11 / P11 + Lab Extra
-# Gerado em: 20260506_1635
+# Gerado em: 2026-05-06
 # Link base: https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/
 
 ======================================================================
-
 ─── Geovanna Teresa Felix (2313275) ───
 Nota Final: 2.00 / 2.00
 
@@ -18,37 +17,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Vinicius Rodrigues Martins (2311066) ───
-Nota Final: 1.87 / 2.00
-
-Olá Vinicius,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311066-Vinicius_Rodrigues_Martins.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Camilly Christine Sacch Floriano (2312301) ───
-Nota Final: 1.75 / 2.00
-
-Olá Camilly,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312301-Camilly_Christine_Sacch_Floriano.txt
-
-Nota Final: 1.75 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Fernando Sergio Ribeiro da Silva (2310254) ───
 Nota Final: 2.00 / 2.00
 
@@ -63,52 +31,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Wanderley Pereira de Souza Neto (2313397) ───
-Nota Final: 1.75 / 2.00
-
-Olá Wanderley,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2313397-Wanderley_Pereira_de_Souza_Neto.txt
-
-Nota Final: 1.75 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Gabriel Bertonsin Silva Brito (2321135) ───
-Nota Final: 1.87 / 2.00
-
-Olá Gabriel,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2321135-Gabriel_Bertonsin_Silva_Brito.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Ryan Gustavo Leite Teodoro (2311671) ───
-Nota Final: 1.87 / 2.00
-
-Olá Ryan,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311671-Ryan_Gustavo_Leite_Teodoro.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Andre Marcos de Sousa Tavares (2313280) ───
 Nota Final: 2.00 / 2.00
 
@@ -123,157 +45,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Joao Marcelo Conceicao Sousa (2311149) ───
-Nota Final: 1.87 / 2.00
-
-Olá Joao,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311149-Joao_Marcelo_Conceicao_Sousa.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Kayran Henrique Reis Teixeira (2310370) ───
-Nota Final: 1.87 / 2.00
-
-Olá Kayran,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310370-Kayran_Henrique_Reis_Teixeira.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Rafael Souto Sena (2310095) ───
-Nota Final: 1.87 / 2.00
-
-Olá Rafael,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310095-Rafael_Souto_Sena.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Allan Silveira de Lima (2311427) ───
-Nota Final: 1.75 / 2.00
-
-Olá Allan,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311427-Allan_Silveira_de_Lima.txt
-
-Nota Final: 1.75 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Nicolas Amaral de Almeida (2310794) ───
-Nota Final: 1.75 / 2.00
-
-Olá Nicolas,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310794-Nicolas_Amaral_de_Almeida.txt
-
-Nota Final: 1.75 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Adriel Fernandes Campos (2310107) ───
-Nota Final: 1.75 / 2.00
-
-Olá Adriel,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310107-Adriel_Fernandes_Campos.txt
-
-Nota Final: 1.75 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Arthur Caixeta de Souza (2310864) ───
-Nota Final: 1.75 / 2.00
-
-Olá Arthur,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310864-Arthur_Caixeta_de_Souza.txt
-
-Nota Final: 1.75 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Rafael Franca Martins (2310947) ───
-Nota Final: 1.87 / 2.00
-
-Olá Rafael,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310947-Rafael_Franca_Martins.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Kalleb Claudino de Souza (2312735) ───
-Nota Final: 1.87 / 2.00
-
-Olá Kalleb,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312735-Kalleb_Claudino_de_Souza.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Guilherme Poloniato Salomao (2310359) ───
-Nota Final: 1.87 / 2.00
-
-Olá Guilherme,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310359-Guilherme_Poloniato_Salomao.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Felipe Rodrigues Sousa (2310179) ───
 Nota Final: 2.00 / 2.00
 
@@ -288,7 +59,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
 ─── Rachel Vieira Ramos Alves (2310775) ───
 Nota Final: 2.00 / 2.00
 
@@ -303,22 +73,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Juliano Quirino Junior (2311420) ───
-Nota Final: 1.87 / 2.00
-
-Olá Juliano,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311420-Juliano_Quirino_Junior.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Hugo Gabriel Cunha Alves (2312923) ───
 Nota Final: 2.00 / 2.00
 
@@ -333,7 +87,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
 ─── Leticia de Fatima Barcelos Porto (2311089) ───
 Nota Final: 2.00 / 2.00
 
@@ -348,37 +101,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Ana Clara Rodrigues Pires (2311991) ───
-Nota Final: 1.87 / 2.00
-
-Olá Ana,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311991-Ana_Clara_Rodrigues_Pires.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Kaua Barbosa Goncalves (2311131) ───
-Nota Final: 1.37 / 2.00
-
-Olá Kaua,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311131-Kaua_Barbosa_Goncalves.txt
-
-Nota Final: 1.37 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Eduardo Fernandes Habib Vieira (2310935) ───
 Nota Final: 2.00 / 2.00
 
@@ -393,22 +115,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Vitor de Aguiar Adriao (2310796) ───
-Nota Final: 1.37 / 2.00
-
-Olá Vitor,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310796-Vitor_de_Aguiar_Adriao.txt
-
-Nota Final: 1.37 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Samuel Elias Morais Pereira (2310544) ───
 Nota Final: 2.00 / 2.00
 
@@ -423,37 +129,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Beatriz Araujo Nogueira Lima (2310030) ───
-Nota Final: 0.00 / 2.00
-
-Olá Beatriz,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310030-Beatriz_Araujo_Nogueira_Lima.txt
-
-Nota Final: 0.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Guilherme Miguel Pereira Oliveira (2310078) ───
-Nota Final: 0.62 / 2.00
-
-Olá Guilherme,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310078-Guilherme_Miguel_Pereira_Oliveira.txt
-
-Nota Final: 0.62 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Victor Hugo Aquino dos Santos (2310096) ───
 Nota Final: 2.00 / 2.00
 
@@ -468,82 +143,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Andre Filho Nunes dos Santos (2310176) ───
-Nota Final: 0.00 / 2.00
-
-Olá Andre,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310176-Andre_Filho_Nunes_dos_Santos.txt
-
-Nota Final: 0.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Gustavo Henrique Tavares Borges (2311157) ───
-Nota Final: 0.00 / 2.00
-
-Olá Gustavo,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311157-Gustavo_Henrique_Tavares_Borges.txt
-
-Nota Final: 0.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Jonatas Camargo Brandao (2312616) ───
-Nota Final: 1.87 / 2.00
-
-Olá Jonatas,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312616-Jonatas_Camargo_Brandao.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Jullio Cesar Godoi Dutra (2310206) ───
-Nota Final: 0.00 / 2.00
-
-Olá Jullio,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310206-Jullio_Cesar_Godoi_Dutra.txt
-
-Nota Final: 0.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Vinicius Fernandes de Jesus (2312975) ───
-Nota Final: 1.00 / 2.00
-
-Olá Vinicius,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312975-Vinicius_Fernandes_de_Jesus.txt
-
-Nota Final: 1.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Eduardo de Oliveira Araujo (2310173) ───
 Nota Final: 2.00 / 2.00
 
@@ -558,67 +157,6 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Gabriel Pedro Silva Dutra (2310154) ───
-Nota Final: 0.00 / 2.00
-
-Olá Gabriel,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310154-Gabriel_Pedro_Silva_Dutra.txt
-
-Nota Final: 0.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Kauan Alexander Alves Santos (2310656) ───
-Nota Final: 1.00 / 2.00
-
-Olá Kauan,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310656-Kauan_Alexander_Alves_Santos.txt
-
-Nota Final: 1.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Luiz Felipe Bento de Souza Lima (2121213) ───
-Nota Final: 1.87 / 2.00
-
-Olá Luiz,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2121213-Luiz_Felipe_Bento_de_Souza_Lima.txt
-
-Nota Final: 1.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Fabricio Pereira da Costa Filho (2312255) ───
-Nota Final: 1.00 / 2.00
-
-Olá Fabricio,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312255-Fabricio_Pereira_da_Costa_Filho.txt
-
-Nota Final: 1.00 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Felipe da Silva Pereira Alves (2310995) ───
 Nota Final: 2.00 / 2.00
 
@@ -633,22 +171,342 @@ Nota Final: 2.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
+─── Vinicius Rodrigues Martins (2311066) ───
+Nota Final: 1.87 / 2.00
 
-─── Felipe Rocha Martins (2313096) ───
-Nota Final: 0.74 / 2.00
-
-Olá Felipe,
+Olá Vinicius,
 
 Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
 
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2313096-Felipe_Rocha_Martins.txt
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311066-Vinicius_Rodrigues_Martins.txt
 
-Nota Final: 0.74 / 2.00
+Nota Final: 1.87 / 2.00
 
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
+─── Gabriel Bertonsin Silva Brito (2321135) ───
+Nota Final: 1.87 / 2.00
 
+Olá Gabriel,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2321135-Gabriel_Bertonsin_Silva_Brito.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Ryan Gustavo Leite Teodoro (2311671) ───
+Nota Final: 1.87 / 2.00
+
+Olá Ryan,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311671-Ryan_Gustavo_Leite_Teodoro.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Joao Marcelo Conceicao Sousa (2311149) ───
+Nota Final: 1.87 / 2.00
+
+Olá Joao,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311149-Joao_Marcelo_Conceicao_Sousa.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Kayran Henrique Reis Teixeira (2310370) ───
+Nota Final: 1.87 / 2.00
+
+Olá Kayran,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310370-Kayran_Henrique_Reis_Teixeira.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Rafael Souto Sena (2310095) ───
+Nota Final: 1.87 / 2.00
+
+Olá Rafael,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310095-Rafael_Souto_Sena.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Rafael Franca Martins (2310947) ───
+Nota Final: 1.87 / 2.00
+
+Olá Rafael,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310947-Rafael_Franca_Martins.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Kalleb Claudino de Souza (2312735) ───
+Nota Final: 1.87 / 2.00
+
+Olá Kalleb,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312735-Kalleb_Claudino_de_Souza.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Guilherme Poloniato Salomao (2310359) ───
+Nota Final: 1.87 / 2.00
+
+Olá Guilherme,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310359-Guilherme_Poloniato_Salomao.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Juliano Quirino Junior (2311420) ───
+Nota Final: 1.87 / 2.00
+
+Olá Juliano,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311420-Juliano_Quirino_Junior.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Ana Clara Rodrigues Pires (2311991) ───
+Nota Final: 1.87 / 2.00
+
+Olá Ana,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311991-Ana_Clara_Rodrigues_Pires.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Jonatas Camargo Brandao (2312616) ───
+Nota Final: 1.87 / 2.00
+
+Olá Jonatas,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312616-Jonatas_Camargo_Brandao.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Luiz Felipe Bento de Souza Lima (2121213) ───
+Nota Final: 1.87 / 2.00
+
+Olá Luiz,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2121213-Luiz_Felipe_Bento_de_Souza_Lima.txt
+
+Nota Final: 1.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Camilly Christine Sacch Floriano (2312301) ───
+Nota Final: 1.75 / 2.00
+
+Olá Camilly,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312301-Camilly_Christine_Sacch_Floriano.txt
+
+Nota Final: 1.75 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Wanderley Pereira de Souza Neto (2313397) ───
+Nota Final: 1.75 / 2.00
+
+Olá Wanderley,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2313397-Wanderley_Pereira_de_Souza_Neto.txt
+
+Nota Final: 1.75 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Allan Silveira de Lima (2311427) ───
+Nota Final: 1.75 / 2.00
+
+Olá Allan,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311427-Allan_Silveira_de_Lima.txt
+
+Nota Final: 1.75 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Nicolas Amaral de Almeida (2310794) ───
+Nota Final: 1.75 / 2.00
+
+Olá Nicolas,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310794-Nicolas_Amaral_de_Almeida.txt
+
+Nota Final: 1.75 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Adriel Fernandes Campos (2310107) ───
+Nota Final: 1.75 / 2.00
+
+Olá Adriel,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310107-Adriel_Fernandes_Campos.txt
+
+Nota Final: 1.75 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Arthur Caixeta de Souza (2310864) ───
+Nota Final: 1.75 / 2.00
+
+Olá Arthur,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310864-Arthur_Caixeta_de_Souza.txt
+
+Nota Final: 1.75 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Kaua Barbosa Goncalves (2311131) ───
+Nota Final: 1.37 / 2.00
+
+Olá Kaua,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311131-Kaua_Barbosa_Goncalves.txt
+
+Nota Final: 1.37 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Vitor de Aguiar Adriao (2310796) ───
+Nota Final: 1.37 / 2.00
+
+Olá Vitor,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310796-Vitor_de_Aguiar_Adriao.txt
+
+Nota Final: 1.37 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Vinicius Fernandes de Jesus (2312975) ───
+Nota Final: 1.00 / 2.00
+
+Olá Vinicius,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312975-Vinicius_Fernandes_de_Jesus.txt
+
+Nota Final: 1.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Kauan Alexander Alves Santos (2310656) ───
+Nota Final: 1.00 / 2.00
+
+Olá Kauan,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310656-Kauan_Alexander_Alves_Santos.txt
+
+Nota Final: 1.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Fabricio Pereira da Costa Filho (2312255) ───
+Nota Final: 1.00 / 2.00
+
+Olá Fabricio,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2312255-Fabricio_Pereira_da_Costa_Filho.txt
+
+Nota Final: 1.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
 ─── Igor Augusto Ribeiro de Paula (2312271) ───
 Nota Final: 1.00 / 2.00
 
@@ -663,7 +521,6 @@ Nota Final: 1.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
 ─── Joao Marcelo Gomes Pereira Pinto (2310685) ───
 Nota Final: 1.00 / 2.00
 
@@ -678,7 +535,6 @@ Nota Final: 1.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
 ─── Gabriel Weidlich Santos (2310272) ───
 Nota Final: 1.00 / 2.00
 
@@ -693,67 +549,6 @@ Nota Final: 1.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Joao Vitor Macieira de Andrade (2310287) ───
-Nota Final: 0.87 / 2.00
-
-Olá Joao,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310287-Joao_Vitor_Macieira_de_Andrade.txt
-
-Nota Final: 0.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Carlos Eduardo Silva Costa (2311250) ───
-Nota Final: 0.87 / 2.00
-
-Olá Carlos,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311250-Carlos_Eduardo_Silva_Costa.txt
-
-Nota Final: 0.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Sofia Silva Vieira D'abadia (2311087) ───
-Nota Final: 0.75 / 2.00
-
-Olá Sofia,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311087-Sofia_Silva_Vieira_D'abadia.txt
-
-Nota Final: 0.75 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Matheus Abrao Flores (2310200) ───
-Nota Final: 0.50 / 2.00
-
-Olá Matheus,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310200-Matheus_Abrao_Flores.txt
-
-Nota Final: 0.50 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Matheus Sabino Ribeiro (2313148) ───
 Nota Final: 1.00 / 2.00
 
@@ -768,37 +563,6 @@ Nota Final: 1.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Deusmair Junio Souza Prado (2310074) ───
-Nota Final: 0.87 / 2.00
-
-Olá Deusmair,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310074-Deusmair_Junio_Souza_Prado.txt
-
-Nota Final: 0.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
-─── Clara Luz Lopes Dias Cruz (2310133) ───
-Nota Final: 0.87 / 2.00
-
-Olá Clara,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310133-Clara_Luz_Lopes_Dias_Cruz.txt
-
-Nota Final: 0.87 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Hamilton Naranjo Junior (2310262) ───
 Nota Final: 1.00 / 2.00
 
@@ -813,22 +577,6 @@ Nota Final: 1.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
-
-─── Ian Correa Couto (2310137) ───
-Nota Final: 0.37 / 2.00
-
-Olá Ian,
-
-Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
-
-  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310137-Ian_Correa_Couto.txt
-
-Nota Final: 0.37 / 2.00
-
-Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
-
-======================================================================
-
 ─── Lucas Bastos Franco (2310622) ───
 Nota Final: 1.00 / 2.00
 
@@ -843,7 +591,62 @@ Nota Final: 1.00 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
+─── Joao Vitor Macieira de Andrade (2310287) ───
+Nota Final: 0.87 / 2.00
 
+Olá Joao,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310287-Joao_Vitor_Macieira_de_Andrade.txt
+
+Nota Final: 0.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Carlos Eduardo Silva Costa (2311250) ───
+Nota Final: 0.87 / 2.00
+
+Olá Carlos,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311250-Carlos_Eduardo_Silva_Costa.txt
+
+Nota Final: 0.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Deusmair Junio Souza Prado (2310074) ───
+Nota Final: 0.87 / 2.00
+
+Olá Deusmair,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310074-Deusmair_Junio_Souza_Prado.txt
+
+Nota Final: 0.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Clara Luz Lopes Dias Cruz (2310133) ───
+Nota Final: 0.87 / 2.00
+
+Olá Clara,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310133-Clara_Luz_Lopes_Dias_Cruz.txt
+
+Nota Final: 0.87 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
 ─── Davi Maestri Ribeiro (2311143) ───
 Nota Final: 0.87 / 2.00
 
@@ -858,3 +661,141 @@ Nota Final: 0.87 / 2.00
 Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
 
 ======================================================================
+─── Sofia Silva Vieira D'abadia (2311087) ───
+Nota Final: 0.75 / 2.00
+
+Olá Sofia,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311087-Sofia_Silva_Vieira_D'abadia.txt
+
+Nota Final: 0.75 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Felipe Rocha Martins (2313096) ───
+Nota Final: 0.74 / 2.00
+
+Olá Felipe,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2313096-Felipe_Rocha_Martins.txt
+
+Nota Final: 0.74 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Guilherme Miguel Pereira Oliveira (2310078) ───
+Nota Final: 0.62 / 2.00
+
+Olá Guilherme,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310078-Guilherme_Miguel_Pereira_Oliveira.txt
+
+Nota Final: 0.62 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Matheus Abrao Flores (2310200) ───
+Nota Final: 0.50 / 2.00
+
+Olá Matheus,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310200-Matheus_Abrao_Flores.txt
+
+Nota Final: 0.50 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Ian Correa Couto (2310137) ───
+Nota Final: 0.37 / 2.00
+
+Olá Ian,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310137-Ian_Correa_Couto.txt
+
+Nota Final: 0.37 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Beatriz Araujo Nogueira Lima (2310030) ───
+Nota Final: 0.00 / 2.00
+
+Olá Beatriz,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310030-Beatriz_Araujo_Nogueira_Lima.txt
+
+Nota Final: 0.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Andre Filho Nunes dos Santos (2310176) ───
+Nota Final: 0.00 / 2.00
+
+Olá Andre,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310176-Andre_Filho_Nunes_dos_Santos.txt
+
+Nota Final: 0.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Gustavo Henrique Tavares Borges (2311157) ───
+Nota Final: 0.00 / 2.00
+
+Olá Gustavo,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2311157-Gustavo_Henrique_Tavares_Borges.txt
+
+Nota Final: 0.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Jullio Cesar Godoi Dutra (2310206) ───
+Nota Final: 0.00 / 2.00
+
+Olá Jullio,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310206-Jullio_Cesar_Godoi_Dutra.txt
+
+Nota Final: 0.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
+
+======================================================================
+─── Gabriel Pedro Silva Dutra (2310154) ───
+Nota Final: 0.00 / 2.00
+
+Olá Gabriel,
+
+Sua avaliação da Aula 11 (Prática 11 + Lab Extra) está disponível:
+
+  https://github.com/UniCode-UniEvangelica/2026-aula12-shopfast-inspecao/blob/main/grading_reports/7oA/feedbacks/feedback-2310154-Gabriel_Pedro_Silva_Dutra.txt
+
+Nota Final: 0.00 / 2.00
+
+Em caso de dúvidas, responda esta mensagem ou abra uma issue no repositório da disciplina.
