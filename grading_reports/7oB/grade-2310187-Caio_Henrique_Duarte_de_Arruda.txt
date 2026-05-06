@@ -24,7 +24,6 @@
   SUBTOTAL Lab Avancado              : 1.00 / 1.00
 
   Observacoes Lab Avancado:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 1 commit(s) neste PR.
 
 -----------------------------------------------------------------
   NOTA FINAL (Pratica11 + Lab)       : 1.00 / 2.00
@@ -38,5 +37,4 @@
      com o arquivo tests/test_pagamentos.py corrigido.
 
   [Lab Avancado -- PR #74 em UniCode-UniEvangelica/2026-2-unievangelica-payments-7ob]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 1 commit(s) neste PR.
 -----------------------------------------------------------------

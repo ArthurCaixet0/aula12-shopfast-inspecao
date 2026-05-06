@@ -1,0 +1,34 @@
+═══════════════════════════════════════════════════════
+  FEEDBACK — Aula 11 / Pratica 11 + Lab Extra
+  Aluno  : Guilherme Miguel Pereira Oliveira
+  Matric.: 2310078
+  Data   : 20260506
+═══════════════════════════════════════════════════════
+
+┌─ PRÁTICA 11 (Testes Unitários) — PR #38
+│
+  C1 — test_aplicar_juros_atraso: 0.12/0.25
+  C2 — Arrange/Act/Assert em todos os testes: 0.25/0.25
+  C3 — test_processar_reembolso (≥3 casos BVA): 0.00/0.25
+  C4 — CI verde (todos os testes passam): 0.25/0.25
+  ─────────────────────────────────────────────
+  TOTAL P11: 0.62/1.00
+└──────────────────────────────────────────────────────
+
+┌─ LAB EXTRA (Testes de Integração)
+│
+  PR Lab Extra: #não identificado
+  Gabarito: 0/16 testes passaram
+  ─────────────────────────────────────────────
+  TOTAL Lab Extra: 0.00/1.00
+└──────────────────────────────────────────────────────
+
+╔═══════════════════════════════════════════════════════╗
+║   NOTA FINAL: 0.62 / 2.00                            ║
+╚═══════════════════════════════════════════════════════╝
+
+Observações do corretor:
+  • P11 via PR#38 (test_pagamentos.py)
+  • Lab colado no AVA sem PR - nota 0
+  • C1 parcial: test renomeado p/ test_aplicar_juros_atraso_calculo_exato
+  • C3 ausente: test renomeado p/ test_processar_reembolso_*

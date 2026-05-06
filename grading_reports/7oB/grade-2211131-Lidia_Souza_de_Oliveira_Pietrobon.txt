@@ -15,7 +15,6 @@
   SUBTOTAL Pratica11                 : 0.87 / 1.00
 
   Observacoes Pratica11:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 24 commit(s) neste PR.
     * C2 parcial (0.12): apenas 7/11 funcoes tem # Arrange / # Act / # Assert. Adicione os 3 comentarios de secao em TODOS os test_*.
 
   LAB AVANCADO -- Integracao SQLite (app/carrinho_db.py)
@@ -37,7 +36,6 @@
   TEXTO PARA NOTIFICACAO DO ALUNO
 -----------------------------------------------------------------
   [Pratica11 -- PR #27 em UniCode-UniEvangelica/2026-2-unievangelica-payments]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 24 commit(s) neste PR.
     - C2 parcial (0.12): apenas 7/11 funcoes tem # Arrange / # Act / # Assert. Adicione os 3 comentarios de secao em TODOS os test_*.
 
   [Lab Avancado] PR nao encontrado na org.

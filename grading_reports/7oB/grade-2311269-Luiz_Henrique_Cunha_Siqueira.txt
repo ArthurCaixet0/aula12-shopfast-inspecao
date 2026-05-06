@@ -15,7 +15,6 @@
   SUBTOTAL Pratica11                 : 0.75 / 1.00
 
   Observacoes Pratica11:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 24 commit(s) neste PR.
     * C4 (0.00): 1 de 4 teste(s) falham. Todos os testes devem passar (CI verde) para obter este criterio.
 
   LAB AVANCADO -- Integracao SQLite (app/carrinho_db.py)
@@ -34,7 +33,6 @@
   TEXTO PARA NOTIFICACAO DO ALUNO
 -----------------------------------------------------------------
   [Pratica11 -- PR #17 em UniCode-UniEvangelica/2026-2-unievangelica-payments]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 24 commit(s) neste PR.
     - C4 (0.00): 1 de 4 teste(s) falham. Todos os testes devem passar (CI verde) para obter este criterio.
 
   [Lab Avancado] PR nao encontrado na org.

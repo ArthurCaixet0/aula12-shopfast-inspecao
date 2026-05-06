@@ -15,7 +15,6 @@
   SUBTOTAL Pratica11                 : 0.50 / 1.00
 
   Observacoes Pratica11:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 23 commit(s) neste PR.
     * C3 (0.00): test_processar_reembolso nao implementado (sem asserts).
     * C4 (0.00): 3 de 10 teste(s) falham. Todos os testes devem passar (CI verde) para obter este criterio.
 
@@ -35,7 +34,6 @@
   TEXTO PARA NOTIFICACAO DO ALUNO
 -----------------------------------------------------------------
   [Pratica11 -- PR #50 em UniCode-UniEvangelica/2026-2-unievangelica-payments]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 23 commit(s) neste PR.
     - C3 (0.00): test_processar_reembolso nao implementado (sem asserts).
     - C4 (0.00): 3 de 10 teste(s) falham. Todos os testes devem passar (CI verde) para obter este criterio.
 

@@ -15,7 +15,6 @@
   SUBTOTAL Pratica11                 : 0.87 / 1.00
 
   Observacoes Pratica11:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 25 commit(s) neste PR.
     * C3 parcial (0.12): test_processar_reembolso passa mas tem apenas 2 assert(s). Minimo 3 casos de valor limite: (1) reembolso parcial=50.0, (2) reembolso total=100.0, (3) reembolso invalido -> retorna -1.0.
 
   LAB AVANCADO -- Integracao SQLite (app/carrinho_db.py)
@@ -25,7 +24,6 @@
   SUBTOTAL Lab Avancado              : 1.00 / 1.00
 
   Observacoes Lab Avancado:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 1 commit(s) neste PR.
 
 -----------------------------------------------------------------
   NOTA FINAL (Pratica11 + Lab)       : 1.87 / 2.00
@@ -34,9 +32,7 @@
   TEXTO PARA NOTIFICACAO DO ALUNO
 -----------------------------------------------------------------
   [Pratica11 -- PR #23 em UniCode-UniEvangelica/2026-2-unievangelica-payments]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 25 commit(s) neste PR.
     - C3 parcial (0.12): test_processar_reembolso passa mas tem apenas 2 assert(s). Minimo 3 casos de valor limite: (1) reembolso parcial=50.0, (2) reembolso total=100.0, (3) reembolso invalido -> retorna -1.0.
 
   [Lab Avancado -- PR #62 em UniCode-UniEvangelica/2026-2-unievangelica-payments-7ob]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 1 commit(s) neste PR.
 -----------------------------------------------------------------

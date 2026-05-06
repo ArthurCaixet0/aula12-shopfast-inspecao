@@ -15,7 +15,6 @@
   SUBTOTAL Pratica11                 : 1.00 / 1.00
 
   Observacoes Pratica11:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 21 commit(s) neste PR.
 
   LAB AVANCADO -- Integracao SQLite (app/carrinho_db.py)
   Repo      : UniCode-UniEvangelica/2026-2-unievangelica-payments-7ob
@@ -24,7 +23,6 @@
   SUBTOTAL Lab Avancado              : 1.00 / 1.00
 
   Observacoes Lab Avancado:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 1 commit(s) neste PR.
 
 -----------------------------------------------------------------
   NOTA FINAL (Pratica11 + Lab)       : 2.00 / 2.00

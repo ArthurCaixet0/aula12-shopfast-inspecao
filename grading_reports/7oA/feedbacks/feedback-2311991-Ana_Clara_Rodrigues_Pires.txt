@@ -1,0 +1,32 @@
+═══════════════════════════════════════════════════════
+  FEEDBACK — Aula 11 / Pratica 11 + Lab Extra
+  Aluno  : Ana Clara Rodrigues Pires
+  Matric.: 2311991
+  Data   : 20260506
+═══════════════════════════════════════════════════════
+
+┌─ PRÁTICA 11 (Testes Unitários) — PR #79
+│
+  C1 — test_aplicar_juros_atraso: 0.25/0.25
+  C2 — Arrange/Act/Assert em todos os testes: 0.12/0.25
+  C3 — test_processar_reembolso (≥3 casos BVA): 0.25/0.25
+  C4 — CI verde (todos os testes passam): 0.25/0.25
+  ─────────────────────────────────────────────
+  TOTAL P11: 0.87/1.00
+└──────────────────────────────────────────────────────
+
+┌─ LAB EXTRA (Testes de Integração)
+│
+  PR Lab Extra: #79
+  Gabarito: 16/16 testes passaram
+  ─────────────────────────────────────────────
+  TOTAL Lab Extra: 1.00/1.00
+└──────────────────────────────────────────────────────
+
+╔═══════════════════════════════════════════════════════╗
+║   NOTA FINAL: 1.87 / 2.00                            ║
+╚═══════════════════════════════════════════════════════╝
+
+Observações do corretor:
+  • C2 parcial (0.12): apenas 3/4 funcoes tem # Arrange / # Act / # Assert. Adicione os 3 comentarios de secao em TODOS os test_*.
+  • lab11 no mesmo PR que pratica11 (branch unica)

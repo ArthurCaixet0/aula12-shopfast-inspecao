@@ -34,7 +34,7 @@ matricula,nome,login,pratica11_pr,p11_C1,p11_C2,p11_C3,p11_C4,pratica11_total,la
 2311157,Gustavo Henrique Tavares Borges,UNKNOWN,,0.0,0.0,0.0,0.0,0.0,,0,16,0.0,0.0,"PR de Pratica11 nao submetido; Fork externo, sem PR na org; PR de Lab Avancado nao submetido; Fork externo, sem PR na org; Fork externo, sem PR na org"
 2312616,Jonatas Camargo Brandao,Jonatassss,45,0.25,0.25,0.12,0.25,0.87,76,16,16,1.0,1.87,"C3 parcial (0.12): test_processar_reembolso passa mas tem apenas 2 assert(s). Minimo 3 casos de valor limite: (1) reembolso parcial=50.0, (2) reembolso total=100.0, (3) reembolso invalido -> retorna -1.0.; pratica11 branch=entrega-final (nao-padrao)"
 2310206,Jullio Cesar Godoi Dutra,JullioDutra,,0.0,0.0,0.0,0.0,0.0,,0,16,0.0,0.0,Fork criado sem commits do aluno (JullioDutra/repo) - nota 0 (sem implementacao verificavel)
-2312975,Vinicius Fernandes de Jesus,sevinicius,,0.0,0.0,0.0,0.0,0.0,7oB#68,16,16,1.0,1.0,Lab aceito via PR no repo 7oB (PR#68) - 16/16 gabarito; PR de Pratica11 nao submetido ao repo correto
+2312975,Vinicius Fernandes de Jesus,sevinicius,,0.0,0.0,0.0,0.0,0.0,7oB#68,16,16,1.0,1.0,Lab aceito via PR no repo 7oB (PR#68) - 16/16 gabarito
 2310173,Eduardo de Oliveira Araujo,Eduardo876,51,0.25,0.25,0.25,0.25,1.0,51,16,16,1.0,2.0,lab11 no mesmo PR que pratica11 (branch unica)
 2310154,Gabriel Pedro Silva Dutra,UNKNOWN,,0.0,0.0,0.0,0.0,0.0,,0,16,0.0,0.0,Plagio identificado - usa codigo do PR#59 (Andre Marcos de Sousa Tavares); nota 0
 2310656,Kauan Alexander Alves Santos,kakalexander,2,0.25,0.25,0.25,0.25,1.0,,0,16,0.0,1.0,PR de Lab Avancado nao submetido

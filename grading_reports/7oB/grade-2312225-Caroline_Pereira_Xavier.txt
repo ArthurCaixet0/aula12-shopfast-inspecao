@@ -25,7 +25,6 @@
   SUBTOTAL Lab Avancado              : 1.00 / 1.00
 
   Observacoes Lab Avancado:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 26 commit(s) neste PR.
 
   Obs geral: P11: fork externo (carolware), sem PR na org
 
@@ -41,5 +40,4 @@
      com o arquivo tests/test_pagamentos.py corrigido.
 
   [Lab Avancado -- PR #56 em UniCode-UniEvangelica/2026-2-unievangelica-payments-7ob]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 26 commit(s) neste PR.
 -----------------------------------------------------------------

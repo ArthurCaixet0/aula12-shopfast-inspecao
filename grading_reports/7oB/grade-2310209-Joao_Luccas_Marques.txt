@@ -15,7 +15,6 @@
   SUBTOTAL Pratica11                 : 1.00 / 1.00
 
   Observacoes Pratica11:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 21 commit(s) neste PR.
 
   LAB AVANCADO -- Integracao SQLite (app/carrinho_db.py)
   Repo      : UniCode-UniEvangelica/2026-2-unievangelica-payments-7ob
@@ -24,7 +23,6 @@
   SUBTOTAL Lab Avancado              : 0.75 / 1.00
 
   Observacoes Lab Avancado:
-    * Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 22 commit(s) neste PR.
     * Gabarito falhou: test_item_persiste_com_dados_corretos -- verifique a implementacao correspondente em app/carrinho_db.py
     * Gabarito falhou: test_pode_adicionar_apos_limpar -- verifique a implementacao correspondente em app/carrinho_db.py
 
@@ -35,10 +33,8 @@
   TEXTO PARA NOTIFICACAO DO ALUNO
 -----------------------------------------------------------------
   [Pratica11 -- PR #22 em UniCode-UniEvangelica/2026-2-unievangelica-payments]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 21 commit(s) neste PR.
 
   [Lab Avancado -- PR #64 em UniCode-UniEvangelica/2026-2-unievangelica-payments-7ob]
-    - Atencao: Requisito de 2 commits NAO ATENDIDO — O aluno submeteu 22 commit(s) neste PR.
     - Gabarito falhou: test_item_persiste_com_dados_corretos -- verifique a implementacao correspondente em app/carrinho_db.py
     - Gabarito falhou: test_pode_adicionar_apos_limpar -- verifique a implementacao correspondente em app/carrinho_db.py
 -----------------------------------------------------------------

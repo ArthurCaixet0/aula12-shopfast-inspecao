@@ -1,0 +1,35 @@
+═══════════════════════════════════════════════════════
+  FEEDBACK — Aula 11 / Pratica 11 + Lab Extra
+  Aluno  : Matheus Abrao Flores
+  Matric.: 2310200
+  Data   : 20260506
+═══════════════════════════════════════════════════════
+
+┌─ PRÁTICA 11 (Testes Unitários) — PR #21
+│
+  C1 — test_aplicar_juros_atraso: 0.00/0.25
+  C2 — Arrange/Act/Assert em todos os testes: 0.25/0.25
+  C3 — test_processar_reembolso (≥3 casos BVA): 0.00/0.25
+  C4 — CI verde (todos os testes passam): 0.25/0.25
+  ─────────────────────────────────────────────
+  TOTAL P11: 0.50/1.00
+└──────────────────────────────────────────────────────
+
+┌─ LAB EXTRA (Testes de Integração)
+│
+  PR Lab Extra: #não identificado
+  Gabarito: 0/16 testes passaram
+  ─────────────────────────────────────────────
+  TOTAL Lab Extra: 0.00/1.00
+└──────────────────────────────────────────────────────
+
+╔═══════════════════════════════════════════════════════╗
+║   NOTA FINAL: 0.50 / 2.00                            ║
+╚═══════════════════════════════════════════════════════╝
+
+Observações do corretor:
+  • C1 (0.00): bug nao corrigido. O assert em test_aplicar_juros_atraso deve verificar '== 105.0'. Juros simples 1%/dia por 5 dias sobre R$100 = R$105.00.
+  • C3 (0.00): test_processar_reembolso falha (asserts detectados: 0). Verifique os 3 casos BVA: parcial=50.0, limite=100.0, invalido (> valor_pago)=-1.0.
+  • PR de Lab Avancado nao submetido
+  • pyc de carrinho commitado mas sem source lab11
+  • pyc de carrinho commitado mas sem source lab11
