@@ -28,12 +28,14 @@ OpenDocument._OpenDocument__replaceGenerator = _patched_replace_generator
 
 BASE    = Path("/Users/gomescarlosjr/Documents/98. Dev Folder/uniEvangélica")
 CSV_PATH = BASE / "grading_reports/7oB/final-grades.csv"
-ODS_IN   = BASE / "grading_reports/112970111-07B20261 Notas.ods"
+# ODS da turma 7oB — exportado do Moodle com a coluna de Lab Extra (col 6)
+ODS_IN   = BASE / "2026-2-unievangelica-payments-7ob/relatorios/7oB/112970111-07B20261 Notas_20260504_1542.ods"
 TS       = datetime.now().strftime("%Y%m%d_%H%M")
-ODS_OUT  = BASE / f"grading_reports/112970111-07B20261 Notas_{TS}.ods"
+ODS_OUT  = BASE / f"grading_reports/7oB/112970111-07B20261 Notas_{TS}.ods"
 
-COL_P11  = 6   # Pratica11 (0-indexed)
-COL_LAB  = 7   # Lab Avançado (0-indexed)
+# ODS do 7oB tem: Col 6 = Lab Avançado (não tem col de Prática 11)
+COL_P11  = None  # não existe coluna P11 neste ODS do 7oB
+COL_LAB  = 6    # Lab Avançado (0-indexed)
 
 
 def normalize(s: str) -> str:
@@ -107,7 +109,8 @@ for i, row in enumerate(rows[1:], 1):   # skip header
     if grade:
         p11_val = f"{grade['pratica11_total']:.2f}"
         lab_val = f"{grade['lab11_total']:.2f}"
-        set_cell_string(expanded[COL_P11], p11_val)
+        if COL_P11 is not None:
+            set_cell_string(expanded[COL_P11], p11_val)
         set_cell_string(expanded[COL_LAB], lab_val)
         matched.append(f"{matricula} | {full_name:<40} | P11={p11_val} Lab={lab_val}")
         if grade["nota_final"] == 0:
